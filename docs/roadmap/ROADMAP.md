@@ -4,6 +4,7 @@
 - Target Quest 3 as the first practical revival platform.
 - Make OpenXR portability a design goal so future Apple Vision Pro and Android XR exploration is cheaper.
 - Preserve desktop as a debugging and fallback environment during migration.
+- Track execution through `PORTING_BACKLOG.md` and the GitHub issue/project conventions in `ROADMAP_TRACKING.md`.
 
 ## Phase 0 - Baseline Capture
 - Inventory Unity version, packages, plugins, build targets.
